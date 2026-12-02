@@ -1,4 +1,4 @@
-# Lab: Foundational Bash Scripting
+# Lab11:Bash Scripting
 
 ## Lab Objectives
 This lab builds foundational Bash scripting skills through hands-on system tasks. You will start by writing simple sequential scripts, progress to controlling command execution with `&&` and `||` conditional operators, and finish by organizing reusable logic using variables, positional arguments, and functions.
